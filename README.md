@@ -2,9 +2,9 @@
 
 <img src="banner.gif" alt="ATOMIK" width="100%" />
 
-### Solo Game Developer · FiveM Developer
+### Solo Game Developer · FiveM Developer · Owner of Xen Roleplay
 
-I make small, strange games on my own, and scripts for FiveM servers.
+I make small, strange games on my own, and scripts for FiveM servers. I also own and run **Xen Roleplay**, a FiveM roleplay server.
 
 [![Assumed Loss](https://img.shields.io/badge/Assumed_Loss-Play_free-A77BFF?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=1A1029)](https://atomikk0.itch.io/assumed-loss)
 [![Xen Store](https://img.shields.io/badge/Xen_Store-FiveM_scripts-A77BFF?style=for-the-badge&logo=fivem&logoColor=white&labelColor=1A1029)](https://xenshop.xyz)
@@ -19,7 +19,7 @@ I make small, strange games on my own, and scripts for FiveM servers.
 ```lua
 local atomik = {
     role    = "Solo developer",
-    store   = "Xen Store",
+    owner   = { "Xen Roleplay", "Xen Store" },
     builds  = { "Horror games", "FiveM scripts", "Game UI" },
     latest  = "Assumed Loss",
     status  = "The kitchen light is still on."
@@ -97,6 +97,8 @@ Admin menu, reports, safe zones and stash tools.
 Atomik
 ├── Assumed Loss
 │   └── reading your comments, fixing the next version
+├── Xen Roleplay
+│   └── running and building the server
 ├── Xen Store
 │   └── new scripts and updates
 └── Open source
